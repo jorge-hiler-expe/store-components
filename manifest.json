@@ -1,7 +1,7 @@
 {
   "vendor": "experimentality",
   "name": "store-components",
-  "version": "0.0.1",
+  "version": "0.0.2-beta.0",
   "title": "VTEX IO Training - Store Components",
   "description": "Example React blocks editable in the Site Editor and styleable through CSS handles: banner and city list.",
   "builders": {

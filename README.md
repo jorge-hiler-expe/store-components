@@ -38,7 +38,7 @@ vtex link
 
 ## Workshop: barra de envío gratis
 
-Esta app es el punto de partida del workshop. En ella se crea el bloque `free-shipping-bar`, que lee el carrito con `useOrderForm`. La guía paso a paso es `Sesion-03-Workshop-Barra-Envio-Gratis.pdf`.
+Esta app es el punto de partida del workshop. En ella se crea el bloque `free-shipping-bar`, que lee el carrito con `useOrderForm`. La guía paso a paso es `Sesion-04-Workshop-Barra-Envio-Gratis.pdf`.
 
 | Archivo | Qué se agrega |
 | --- | --- |

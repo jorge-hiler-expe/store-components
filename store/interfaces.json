@@ -1,0 +1,14 @@
+{
+  "training-banner": {
+    "component": "TrainingBanner",
+    "content": {
+      "$ref": "app:experimentality.store-components#/definitions/TrainingBanner"
+    }
+  },
+  "city-list": {
+    "component": "CityList"
+  },
+  "product-short-name": {
+    "component": "ProductShortName"
+  }
+}

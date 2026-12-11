@@ -1,0 +1,90 @@
+{
+  "definitions": {
+    "TrainingBanner": {
+      "type": "object",
+      "title": "admin/editor.training-banner.title",
+      "description": "admin/editor.training-banner.description",
+      "properties": {
+        "title": {
+          "title": "admin/editor.training-banner.field.title",
+          "type": "string",
+          "default": "Hello from a React block"
+        },
+        "description": {
+          "title": "admin/editor.training-banner.field.description",
+          "type": "string",
+          "default": "This text can be edited in the Site Editor.",
+          "widget": {
+            "ui:widget": "textarea"
+          }
+        },
+        "imageUrl": {
+          "title": "admin/editor.training-banner.field.imageUrl",
+          "type": "string",
+          "widget": {
+            "ui:widget": "image-uploader"
+          }
+        },
+        "imageAlt": {
+          "title": "admin/editor.training-banner.field.imageAlt",
+          "type": "string"
+        },
+        "showButton": {
+          "title": "admin/editor.training-banner.field.showButton",
+          "type": "boolean",
+          "default": true
+        },
+        "buttonText": {
+          "title": "admin/editor.training-banner.field.buttonText",
+          "type": "string",
+          "default": "Learn more"
+        },
+        "buttonLink": {
+          "title": "admin/editor.training-banner.field.buttonLink",
+          "type": "string",
+          "default": "/"
+        },
+        "variant": {
+          "title": "admin/editor.training-banner.field.variant",
+          "type": "string",
+          "enum": [
+            "light",
+            "dark",
+            "brand"
+          ],
+          "enumNames": [
+            "admin/editor.training-banner.variant.light",
+            "admin/editor.training-banner.variant.dark",
+            "admin/editor.training-banner.variant.brand"
+          ],
+          "default": "light"
+        },
+        "alignment": {
+          "title": "admin/editor.training-banner.field.alignment",
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ],
+          "enumNames": [
+            "admin/editor.training-banner.alignment.left",
+            "admin/editor.training-banner.alignment.center",
+            "admin/editor.training-banner.alignment.right"
+          ],
+          "default": "center"
+        },
+        "backgroundColor": {
+          "title": "admin/editor.training-banner.field.backgroundColor",
+          "description": "admin/editor.training-banner.field.colorHint",
+          "type": "string"
+        },
+        "textColor": {
+          "title": "admin/editor.training-banner.field.textColor",
+          "description": "admin/editor.training-banner.field.colorHint",
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -36,9 +36,9 @@ vtex use tunombre
 vtex link
 ```
 
-## Workshop: barra de envío gratis (rama `workshop/free-shipping-base`)
+## Workshop: barra de envío gratis
 
-Esta rama es el punto de partida del workshop. En ella se crea el bloque `free-shipping-bar`, que lee el carrito con `useOrderForm`. La guía paso a paso es `Sesion-03-Workshop-Barra-Envio-Gratis.pdf`.
+Esta app es el punto de partida del workshop. En ella se crea el bloque `free-shipping-bar`, que lee el carrito con `useOrderForm`. La guía paso a paso es `Sesion-03-Workshop-Barra-Envio-Gratis.pdf`.
 
 | Archivo | Qué se agrega |
 | --- | --- |

@@ -1,11 +1,18 @@
 import React from 'react'
 import { useQuery } from 'react-apollo'
-import { FormattedMessage } from 'react-intl'
+import { FormattedMessage, defineMessages } from 'react-intl'
 import { FormattedCurrency } from 'vtex.format-currency'
 import { useCssHandles } from 'vtex.css-handles'
 
 import PRODUCT_QUERY from './graphql/product.gql'
 import QuickAddToCart from './QuickAddToCart'
+
+// Static ids so the react builder can extract them (messages builder)
+const messages = defineMessages({
+  loading: { id: 'store/featured-product.loading' },
+  notFound: { id: 'store/featured-product.notFound' },
+  unavailable: { id: 'store/featured-product.unavailable' },
+})
 
 const CSS_HANDLES = [
   'featuredProduct',
@@ -75,12 +82,12 @@ function FeaturedProduct({ title = 'Featured product', slug }: Props) {
   )
   const image = item?.images?.[0]
 
-  let message: string | null = null
+  let message: { id: string } | null = null
 
   if (loading) {
-    message = 'store/featured-product.loading'
+    message = messages.loading
   } else if (!slug || error || !product || !item) {
-    message = 'store/featured-product.notFound'
+    message = messages.notFound
   }
 
   return (
@@ -93,7 +100,7 @@ function FeaturedProduct({ title = 'Featured product', slug }: Props) {
 
       {message ? (
         <p className={`${handles.featuredProductMessage} t-body c-muted-1`}>
-          <FormattedMessage id={message} />
+          <FormattedMessage {...message} />
         </p>
       ) : (
         <>
@@ -130,7 +137,7 @@ function FeaturedProduct({ title = 'Featured product', slug }: Props) {
             </>
           ) : (
             <p className={`${handles.featuredProductMessage} t-body c-danger`}>
-              <FormattedMessage id="store/featured-product.unavailable" />
+              <FormattedMessage {...messages.unavailable} />
             </p>
           )}
         </>

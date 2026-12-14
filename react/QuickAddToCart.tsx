@@ -1,7 +1,15 @@
 import React, { useCallback, useState } from 'react'
-import { FormattedMessage } from 'react-intl'
+import { FormattedMessage, defineMessages } from 'react-intl'
 import { OrderItems } from 'vtex.order-items'
 import { useCssHandles, applyModifiers } from 'vtex.css-handles'
+
+// Static ids so the react builder can extract them (messages builder)
+const messages = defineMessages({
+  button: { id: 'store/quick-add-to-cart.button' },
+  adding: { id: 'store/quick-add-to-cart.adding' },
+  added: { id: 'store/quick-add-to-cart.added' },
+  error: { id: 'store/quick-add-to-cart.error' },
+})
 
 const CSS_HANDLES = [
   'quickAddToCart',
@@ -64,22 +72,14 @@ function QuickAddToCart({ skuId, seller = '1', quantity = 1 }: Props) {
         disabled={isLoading}
       >
         <FormattedMessage
-          id={
-            isLoading
-              ? 'store/quick-add-to-cart.adding'
-              : 'store/quick-add-to-cart.button'
-          }
+          {...(isLoading ? messages.adding : messages.button)}
         />
       </button>
 
       {(status === 'added' || status === 'error') && (
         <p className={`${handles.quickAddToCartFeedback} t-small mt3 mb0`}>
           <FormattedMessage
-            id={
-              status === 'added'
-                ? 'store/quick-add-to-cart.added'
-                : 'store/quick-add-to-cart.error'
-            }
+            {...(status === 'added' ? messages.added : messages.error)}
             values={{ quantity }}
           />
         </p>

@@ -27,5 +27,17 @@
   "admin/editor.city-list.field.city": "Ciudad",
   "admin/editor.city-list.field.name": "Nombre de la ciudad",
   "admin/editor.city-list.field.region": "Región / provincia",
-  "admin/editor.city-list.field.editorItemTitle": "Etiqueta en la lista del Site Editor"
+  "admin/editor.city-list.field.editorItemTitle": "Etiqueta en la lista del Site Editor",
+  "admin/editor.featured-product.title": "Producto destacado",
+  "admin/editor.featured-product.description": "Producto consultado con una query GraphQL propia",
+  "admin/editor.featured-product.field.title": "Título de la sección",
+  "admin/editor.featured-product.field.slug": "Slug del producto",
+  "admin/editor.featured-product.field.slugHint": "La parte de la URL antes de /p. Ejemplo: en /camisa-azul/p es camisa-azul.",
+  "store/featured-product.loading": "Cargando producto…",
+  "store/featured-product.notFound": "No encontramos este producto.",
+  "store/featured-product.unavailable": "Producto agotado",
+  "store/quick-add-to-cart.button": "Agregar al carrito",
+  "store/quick-add-to-cart.adding": "Agregando…",
+  "store/quick-add-to-cart.added": "{quantity, plural, one {Se agregó # unidad} other {Se agregaron # unidades}} al carrito.",
+  "store/quick-add-to-cart.error": "No pudimos agregar el producto. Intenta de nuevo."
 }

@@ -27,5 +27,17 @@
   "admin/editor.city-list.field.city": "Label of each item in the list",
   "admin/editor.city-list.field.name": "Field label: city name",
   "admin/editor.city-list.field.region": "Field label: city region",
-  "admin/editor.city-list.field.editorItemTitle": "Field label: name shown for each row in the Site Editor list"
+  "admin/editor.city-list.field.editorItemTitle": "Field label: name shown for each row in the Site Editor list",
+  "admin/editor.featured-product.title": "Site Editor title of the featured product block",
+  "admin/editor.featured-product.description": "Site Editor description of the featured product block",
+  "admin/editor.featured-product.field.title": "Field label: section title",
+  "admin/editor.featured-product.field.slug": "Field label: product slug",
+  "admin/editor.featured-product.field.slugHint": "Help text: where to find the slug in the product URL",
+  "store/featured-product.loading": "Shown while the product query runs",
+  "store/featured-product.notFound": "Shown when the slug is empty or the product does not exist",
+  "store/featured-product.unavailable": "Shown when no seller has stock",
+  "store/quick-add-to-cart.button": "Add to cart button label",
+  "store/quick-add-to-cart.adding": "Button label while the item is being added",
+  "store/quick-add-to-cart.added": "Confirmation after adding. {quantity} is the number of units",
+  "store/quick-add-to-cart.error": "Error shown when the item could not be added"
 }

@@ -27,6 +27,8 @@ declare module 'vtex.order-manager' {
   interface OrderFormContext {
     orderForm: OrderFormData
     loading: boolean
+    // Replaces the local orderForm, e.g. after a custom checkout mutation
+    setOrderForm: (orderForm: Partial<OrderFormData>) => void
   }
 
   export const OrderForm: {

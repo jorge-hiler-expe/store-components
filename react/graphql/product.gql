@@ -1,0 +1,25 @@
+# Custom query: product by slug (the "linkText" of the URL /{slug}/p).
+# @context says which app resolves it: vtex.search-graphql.
+# Ask only for the fields the component renders.
+query Product($slug: String) {
+  product(slug: $slug) @context(provider: "vtex.search-graphql") {
+    productId
+    productName
+    linkText
+    items {
+      itemId
+      images {
+        imageUrl
+        imageLabel
+      }
+      sellers {
+        sellerId
+        commertialOffer {
+          Price
+          ListPrice
+          AvailableQuantity
+        }
+      }
+    }
+  }
+}

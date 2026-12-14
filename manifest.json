@@ -3,7 +3,7 @@
   "name": "store-components",
   "version": "0.0.2",
   "title": "VTEX IO Training - Store Components",
-  "description": "Example React blocks editable in the Site Editor and styleable through CSS handles: banner and city list.",
+  "description": "Example React blocks for the VTEX IO training: banner, city list, featured product (custom GraphQL query) and quick add to cart.",
   "builders": {
     "react": "3.x",
     "store": "0.x",
@@ -11,7 +11,12 @@
   },
   "dependencies": {
     "vtex.css-handles": "1.x",
-    "vtex.product-context": "0.x"
+    "vtex.product-context": "0.x",
+    "vtex.order-items": "0.x",
+    "vtex.order-manager": "0.x",
+    "vtex.checkout-resources": "0.x",
+    "vtex.search-graphql": "0.x",
+    "vtex.format-currency": "0.x"
   },
   "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
 }

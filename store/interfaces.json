@@ -10,5 +10,14 @@
   },
   "product-short-name": {
     "component": "ProductShortName"
+  },
+  "featured-product": {
+    "component": "FeaturedProduct"
+  },
+  "quick-add-to-cart": {
+    "component": "QuickAddToCart"
+  },
+  "quick-add-to-cart-mutation": {
+    "component": "QuickAddToCartMutation"
   }
 }

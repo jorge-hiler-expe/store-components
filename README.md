@@ -15,7 +15,10 @@ store-components/
 └── react/
     ├── TrainingBanner.tsx   Banner con CSS handles
     ├── CityList.tsx         Lista de ciudades editable en el Site Editor (CityList.schema)
-    └── ProductShortName.tsx Nombre corto del producto con useProduct
+    ├── ProductShortName.tsx Nombre corto del producto con useProduct
+    ├── FeaturedProduct.tsx  Producto por slug con una query propia (react-apollo + graphql/product.gql)
+    ├── QuickAddToCart.tsx   Agregar al carrito con el hook de vtex.order-items
+    └── QuickAddToCartMutation.tsx  Lo mismo con useMutation(MutationAddToCart) + setOrderForm
 ```
 
 | Bloque | Componente |
@@ -23,6 +26,15 @@ store-components/
 | `training-banner` | `TrainingBanner` |
 | `city-list` | `CityList` |
 | `product-short-name` | `ProductShortName` |
+| `featured-product` | `FeaturedProduct` |
+| `quick-add-to-cart` | `QuickAddToCart` |
+| `quick-add-to-cart-mutation` | `QuickAddToCartMutation` |
+
+## Sesión 5: CSS handles, mensajes y GraphQL
+
+- `featured-product`, `quick-add-to-cart` y `quick-add-to-cart-mutation` se usan en la página `/session-5` del theme.
+- Los textos del storefront usan ids `store/…` en `messages/` y se pueden sobrescribir con la mutation `saveV2` de `vtex.messages`.
+- `react/package.json` incluye `react-apollo`, `graphql` y `react-intl` solo para los tipos; `react/typings/gql.d.ts` permite importar archivos `.gql`.
 
 ## Cómo linkear
 

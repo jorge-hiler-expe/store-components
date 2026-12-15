@@ -19,5 +19,14 @@
   },
   "quick-add-to-cart-mutation": {
     "component": "QuickAddToCartMutation"
+  },
+  "gift-provider": {
+    "component": "GiftProvider"
+  },
+  "gift-notice": {
+    "component": "GiftNotice"
+  },
+  "gift-mode-toggle": {
+    "component": "GiftModeToggle"
   }
 }

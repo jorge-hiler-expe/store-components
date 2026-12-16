@@ -10,6 +10,7 @@
     "messages": "1.x"
   },
   "dependencies": {
+    "vtex.order-placed": "2.x",
     "vtex.css-handles": "1.x",
     "vtex.product-context": "0.x",
     "vtex.order-items": "0.x",

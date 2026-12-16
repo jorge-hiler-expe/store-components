@@ -28,5 +28,8 @@
   },
   "gift-mode-toggle": {
     "component": "GiftModeToggle"
+  },
+  "gift-order-summary": {
+    "component": "GiftOrderSummary"
   }
 }
